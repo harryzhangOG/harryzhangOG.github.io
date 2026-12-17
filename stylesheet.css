@@ -321,6 +321,7 @@ main {
 .pub-entry {
   display: flex;
   gap: 1.5rem;
+  scroll-margin-top: 61px;
   padding: 1.25rem 0;
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -332,6 +333,7 @@ main {
 
 .pub-thumb img {
   width: 100%;
+  height: auto;
   border-radius: 8px;
   object-fit: cover;
   display: block;
